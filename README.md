@@ -101,19 +101,7 @@ The project includes:
 
 ---
 
-## Output Screenshots
 
-### Sentiment Distribution
-
-![Sentiment Graph](sentiment_graph.png)
-
----
-
-### Word Cloud
-
-![Word Cloud](wordcloud.png)
-
----
 
 ## How to Run
 
@@ -166,11 +154,6 @@ Run all cells sequentially.
 
 ---
 
-## Author
-
-Your Name
-
----
 
 ## Internship Task
 
